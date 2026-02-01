@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Gymnastics App</string>
+    <string name="points">0</string>
+    <string name="perform">Perform</string>
+    <string name="deduction">Deduction</string>
+    <string name="reset">Reset</string>
+    <string name="routine_complete_or_deduction">You have completed your routine or a deduction was made</string>
+    <string name="deduction_already_made">A deduction was already made</string>
+    <string name="element_number">Routine: %1$d</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Ứng dụng Thể dục dụng cụ</string>
+    <string name="points">0</string>
+    <string name="perform">Cộng Điểm</string>
+    <string name="deduction">Trừ Điểm</string>
+    <string name="reset">Cài lại</string>
+    <string name="routine_complete_or_deduction">Đã hoàn thành bài tập của mình hoặc đã bị trừ điểm</string>
+    <string name="deduction_already_made">Đã bị trừ điểm rồi</string>
+    <string name="element_number">Bài: %1$d</string>
+</resources>
